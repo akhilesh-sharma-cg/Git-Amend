@@ -1,0 +1,3 @@
+.alert::before {
+  content: "⚠️ "; /* Inserts a text string or emoji */
+}
